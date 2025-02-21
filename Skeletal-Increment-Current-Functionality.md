@@ -4,7 +4,7 @@
 * Server sends the 3x3 gameboard to the client and it is printed out
 * Client able to choose an index (0-8) to move character around the board (proper movement rules are not implemented yet)
 * Youtube link below to demo the above
-  * https://youtu.be/9IDV0Txk-IU
+  * https://youtu.be/8M798im8ccI
 
 ### Not yet implemented
 * Game states - aside from drawing the position of the character on the 3x3 board, the server does not know where the character is or if that position is legal
