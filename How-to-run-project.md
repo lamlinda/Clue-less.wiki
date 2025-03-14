@@ -5,4 +5,4 @@
 
 # To start up the project:
 1. run "python .\main.py"
-1. on a web browser, look up "localhost:5000/test"
+1. in a web browser, look up "localhost:5000/test"
